@@ -46,7 +46,7 @@ The page is a guided scroll through nine sections:
 
 Only one external library, pinned by version and loaded from CDN:
 
-- [Mermaid 10.9.1](https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js) — renders the flowchart
+- [Mermaid 10.9.8](https://cdn.jsdelivr.net/npm/mermaid@10.9.8/dist/mermaid.min.js) — renders the flowchart
 
 Everything else (layout, theming, interactivity) is vanilla HTML, CSS, and JavaScript with no build step.
 

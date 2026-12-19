@@ -8,7 +8,7 @@ This project is a **single, self-contained HTML file** (`index.html`). There is 
 .
 ├── index.html        # The entire application (markup + CSS + JS)
 ├── assets/
-│   └── seth.png      # Floating avatar image ("Dr. G")
+│   └── avatar.png    # Floating avatar image ("Dr. G")
 ├── README.md         # Overview, features, how to view
 ├── ARCHITECTURE.md   # This file
 ├── BACKGROUND.md     # Historical/philosophical context and source notes
